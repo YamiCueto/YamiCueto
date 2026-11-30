@@ -28,10 +28,10 @@
 | [**Flowly**](https://github.com/YamiCueto/Flowly) | Flowly - Herramienta web ligera para crear diagramas ER, UML, flowcharts y más. Co... | JavaScript | 2 |
 | [**db-connector-extension**](https://github.com/YamiCueto/db-connector-extension) | Universal Database Connector - VS Code extension for seamless multi-database manag... | TypeScript | 1 |
 | [**promptly**](https://github.com/YamiCueto/promptly) | Promptly - Interfaz de chat moderna y atractiva para conectar con Ollama, OpenAI y... | JavaScript | 1 |
+| [**home-project-io**](https://github.com/YamiCueto/home-project-io) | a personal repository for building home projects usign mcp-blender and any agent | Python | 0 |
 | [**app-sec-academy-io**](https://github.com/YamiCueto/app-sec-academy-io) | Interactive Application Security (AppSec) learning platform covering OWASP, Secure... | TypeScript | 0 |
 | [**blackout-protocol-io**](https://github.com/YamiCueto/blackout-protocol-io) | BLACKOUT PROTOCOL — A browser-based tactical FPS built with Three.js. Survive enem... | JavaScript | 0 |
 | [**personal-finance**](https://github.com/YamiCueto/personal-finance) | Personal finance management system powered by Google Sheets and AI agents for expe... | TypeScript | 0 |
-| [**yamicueto.github.io**](https://github.com/YamiCueto/yamicueto.github.io) | 💻 **Ingeniero de Software | Full Stack Developer | Entusiasta de la IA**      | JavaScript | 0 |
 
 
 ## 💬 Contacto
@@ -49,13 +49,13 @@ Abierto a: **Colaboraciones open source** • **Consultoría** • **Mentoría**
 
 ## 📈 Estadísticas Actualizadas
 
-**Última actualización:** 23/11/2026 20:39 UTC
+**Última actualización:** 30/11/2026 21:44 UTC
 
-**Repositorios públicos:** 40
+**Repositorios públicos:** 41
 
 **Lenguajes más utilizados:**
 - **TypeScript:** 14 proyectos
 - **JavaScript:** 10 proyectos
-- **Python:** 5 proyectos
+- **Python:** 6 proyectos
 - **HTML:** 3 proyectos
 - **Java:** 3 proyectos
